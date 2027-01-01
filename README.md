@@ -19,7 +19,9 @@ A new set of puzzles opens every six hours, and everyone on Earth gets the same 
 | Recall | Bring back what you memorised | Recalling beats rereading |
 | Word | One unusual word, and older ones after a day, a week and a month | Spaced practice |
 
-The [evidence page](https://divine-benevolence.github.io/sharpener/#/evidence) gives the sources and the limits. No puzzle is a treatment, and exercise, sleep, hearing and company matter more.
+**Most of what keeps a mind well happens off the screen:** moving, sleeping, seeing people, hearing and seeing clearly, and looking after the heart. The home page says so, and every set ends with one such thing to do.
+
+The [evidence page](https://divine-benevolence.github.io/sharpener/#/evidence) gives the sources and the limits. No puzzle is a treatment.
 
 ## How it works
 

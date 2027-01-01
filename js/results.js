@@ -33,7 +33,7 @@ export function results(app, n, pencil) {
       h('div', { class: 'pair' },
         h('section', {}, h('h2', {}, 'How it went'), h('table', { class: 'scores' }, h('tbody', {}, STATIONS.filter(([k]) => r.scores[k]).map(([k, name]) => h('tr', {}, h('th', { scope: 'row' }, name), h('td', {}, r.scores[k].text)))))),
         h('section', {}, h('h2', {}, 'Your word'), wordCard(wordOf(n)), r.sentence && h('p', { class: 'mine' }, `You wrote: ${r.sentence}`))),
-      h('section', { class: 'dose' }, h('h2', {}, 'Now leave the screen'), h('p', { class: 'dose-what' }, dose.what), h('p', {}, dose.why)),
+      h('section', { class: 'dose' }, h('h2', {}, 'Now leave the screen'), h('p', { class: 'dose-what' }, dose.what), h('p', {}, dose.why), h('p', { class: 'small' }, 'This counts for more than your score. Moving, sleeping, seeing people and looking after your heart, ears and eyes are the bigger part of keeping a mind well.')),
       h('section', { class: 'honest' }, h('h2', {}, 'To talk about'), h('p', { class: 'talk' }, talk), h('p', { class: 'small' }, 'Everyone who did this set got this question too.')),
       h('section', { class: 'honest' }, h('h2', {}, 'What next'), h('p', {}, n === setAt() ? `That is enough for today. If you want more, the next set opens in ${timeLeft(closesAt(n) - Date.now())}.` : 'This was an earlier set. The current one is waiting.'),
         h('p', { class: 'links' }, h('a', { class: 'more', href: '#/' }, 'Back to today'), h('a', { class: 'more', href: '#/remind' }, 'Remind me tomorrow'), h('a', { class: 'more', href: `#/set/${n}/again` }, 'Do this set again')))),

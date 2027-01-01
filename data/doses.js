@@ -1,6 +1,6 @@
 // One thing to do away from the screen. what | why | which of the big levers it pulls
 export default String.raw`
-Walk for ten minutes, fast enough that singing would be hard.|Moving your body has better evidence behind it than any puzzle.|Exercise
+Walk for ten minutes, fast enough that singing would be hard.|Inactivity is on the list of risks you can change. Too few puzzles is not.|Exercise
 Call someone you have not spoken to this month.|Isolation is one of the 14 risk factors on the Lancet Commission's list. A call counts.|People
 Check when you last had your blood pressure taken.|High blood pressure in midlife is among the best-established risks, and it has no symptoms.|Heart
 Decide now when you will put the phone away tonight.|The brain files the day's memories while you sleep.|Sleep

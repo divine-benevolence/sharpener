@@ -82,6 +82,14 @@ h1:focus, h2:focus { outline: none; }
 .stops strong { font-family: var(--display); font-size: 1.15rem; }
 .stops span { color: var(--soft); }
 
+.beyond { max-width: 40ch; }
+.beyond button { text-decoration: underline; text-underline-offset: .2em; font-weight: 700; padding: .5rem 0; text-align: left; }
+.outside { background: var(--partner-soft); border-radius: 1.25rem; padding: clamp(1.25rem, 4vw, 2.75rem); scroll-margin-top: 1rem; }
+.outside ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2.25rem; margin: .75rem 0; }
+.outside li { display: grid; gap: .2rem; align-content: start; }
+.outside strong { font: 700 1.25rem var(--display); }
+.outside .more, .dose .small { color: inherit; }
+
 .claim { max-width: 46rem; }
 .claim h2 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); }
 .bottom { border-top: 1px solid var(--line); padding: 1.5rem var(--gap) 2.5rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: center; color: var(--soft); font-size: 1rem; }
@@ -283,12 +291,13 @@ textarea { width: 100%; padding: .8rem 1rem; border: 1.5px solid var(--edge); bo
   .hero { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; min-height: 0; }
   .hero h1 { max-width: 12ch; }
   .hero-text { padding: 1.25rem 0 0; }
-  .hero .shaving { grid-column: 1; grid-row: auto; justify-self: end; width: min(88vw, 26rem); margin: -2.5rem -2.5rem -2rem 0; }
+  .hero .shaving { grid-column: 1; grid-row: auto; justify-self: end; width: min(88vw, 26rem); margin: -.25rem -2.5rem -2rem 0; }
   .hero-pencil { margin-left: -24rem; }
   .hero-pencil .stamp { transform: translateX(440px); }
   .hero-pencil .maker { display: none; }
   .windows { grid-template-columns: 1fr 1fr; gap: .75rem; }
   .stops { columns: 1; }
+  .outside ul { grid-template-columns: 1fr; gap: 1.1rem; }
   .pair { grid-template-columns: 1fr; }
   .xw-body { grid-template-columns: 1fr; }
   .xw-list { display: none; }

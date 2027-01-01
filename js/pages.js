@@ -41,6 +41,10 @@ export function evidence(app) {
   frame(app, '#/evidence',
     h('h1', {}, 'What the evidence says'),
     h('p', { class: 'lead' }, 'Some decline with age is normal, and nobody can promise you none. But a good share of it is not fixed. Here is what is known, including the parts that puzzle sellers leave out.'),
+    item('The biggest levers are not on any screen',
+      ['The Lancet Commission of 2024 estimated that about 45% of dementia cases are linked to 14 things that can in principle be changed: less education, hearing loss, high LDL cholesterol, depression, head injury, physical inactivity, diabetes, smoking, high blood pressure, obesity, too much alcohol, isolation, air pollution and untreated vision loss. It is a calculation for whole populations, and not a promise to one person. ', link('https://www.eurekalert.org/news-releases/1052982', 'Summary of the report'), '.'],
+      ['In the U.S. POINTER trial, 2,111 older adults at risk combined exercise, better food, mental and social activity and heart checks for two years. Thinking improved in both groups, and a little more in the one with more structure and support. ', link('https://jamanetwork.com/journals/jama/article-abstract/2837046', 'JAMA, 2025'), '.'],
+      ['Hearing aids made no difference overall in a trial of nearly 1,000 people, but slowed decline by 48% in the group at higher risk. ', link('https://pubmed.ncbi.nlm.nih.gov/37478886/', 'ACHIEVE, 2023'), '.']),
     item('You get better at what you practise, and mostly only at that',
       ['A large review in 2016 found that brain games improve the games, with little sign that they improve everyday thinking. ', link('https://las.illinois.edu/news/2016-10-03/researchers-little-evidence-brain-training-games-yield-real-world-benefits', 'University of Illinois on Simons et al., 2016'), '. That is why each set mixes many kinds of task and teaches you things worth knowing for their own sake.']),
     item('Speed training is the exception worth watching',
@@ -53,10 +57,6 @@ export function evidence(app) {
       ['Students who tested themselves remembered more a week later than students who read the text again. ', link('https://pubmed.ncbi.nlm.nih.gov/16507066/', 'Roediger and Karpicke, 2006'), '. So you recall at the end of each set what you saw at the start, and words come back after a day, a week and a month.']),
     item('Your vocabulary can keep growing for decades',
       ['Raw speed peaks around the age of 18. Vocabulary, in large online samples, peaked in the late sixties or early seventies. ', link('https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/', 'Hartshorne and Germine, 2015'), '. That is the reason for the word at the end.']),
-    item('The biggest levers are not on any screen',
-      ['The Lancet Commission of 2024 estimated that about 45% of dementia cases are linked to 14 things that can in principle be changed: less education, hearing loss, high LDL cholesterol, depression, head injury, physical inactivity, diabetes, smoking, high blood pressure, obesity, too much alcohol, isolation, air pollution and untreated vision loss. It is a calculation for whole populations, and not a promise to one person. ', link('https://www.eurekalert.org/news-releases/1052982', 'Summary of the report'), '.'],
-      ['In the U.S. POINTER trial, 2,111 older adults at risk combined exercise, better food, mental and social activity and heart checks for two years. Thinking improved in both groups, and a little more in the one with more structure and support. ', link('https://jamanetwork.com/journals/jama/article-abstract/2837046', 'JAMA, 2025'), '.'],
-      ['Hearing aids made no difference overall in a trial of nearly 1,000 people, but slowed decline by 48% in the group at higher risk. ', link('https://pubmed.ncbi.nlm.nih.gov/37478886/', 'ACHIEVE, 2023'), '.']),
     item('Can decline be reversed?',
       ['Skills can improve at any age, and causes such as poor sleep, low mood, some medicines, thyroid trouble or a lack of vitamin B12 can often be treated. Dementia itself cannot be reversed today. This site is practice and not treatment. If your memory worries you or those close to you, see a doctor: some causes are easy to fix, and early is better.']));
 }

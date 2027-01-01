@@ -35,6 +35,16 @@ export function bottom() {
     h('label', { for: 'mode' }, 'Brightness ', pick));
 }
 
+// What does more for the mind than any puzzle on this site.
+const OUTSIDE = [
+  ['Move', 'Walk fast, climb stairs, dance, carry things. Outdoors if you can.'],
+  ['See people', 'Talk, eat and laugh with others. Being isolated is a risk in itself.'],
+  ['Sleep well', 'The brain stores the day’s learning at night.'],
+  ['Hear and see clearly', 'Have your hearing and eyes tested, and wear what helps.'],
+  ['Look after your heart', 'Know your blood pressure, cholesterol and blood sugar. Do not smoke, and go easy on alcohol.'],
+  ['Eat real food', 'More vegetables, beans, nuts and fish, and fewer things from a packet.'],
+];
+
 const STOPS = [
   ['Speed', 'Catch two things in one flash. The flash keeps getting shorter.'],
   ['Memorise', 'Faces, a list, a shelf or a message. Hold on to it.'],
@@ -63,6 +73,7 @@ function home() {
       h('div', { class: 'hero-text' },
         h('h1', {}, 'Ten minutes a day to keep your mind sharp'),
         h('p', { class: 'lead' }, 'Everyone on Earth gets the same set. A new one arrives every six hours, and no set comes back.'),
+        h('p', { class: 'beyond' }, 'This is good practice, but most of what keeps a mind well happens off the screen. ', h('button', { type: 'button', onclick: () => document.getElementById('outside').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }, 'See what matters more')),
         h('a', { class: 'start', href: `#/set/${n}` }, done ? `See set No. ${n}` : open ? `Go on with set No. ${n}` : `Start set No. ${n}`),
         h('p', { class: 'left' }, 'The next set opens in ', left)),
       shaving,
@@ -70,10 +81,11 @@ function home() {
       h('p', { class: 'pigment' }, h('strong', {}, `Today’s pencil is ${pencil.name}. `), pencil.story)),
     h('main', { class: 'page' },
       h('section', {}, h('h2', {}, 'Today’s four sets'), h('p', {}, 'One is enough. The times are your own, but the questions are the same in Lima, Lagos and Lahore.'), h('ul', { class: 'windows' }, windows)),
-      h('section', {}, h('h2', {}, 'What is in the ten minutes'), h('ol', { class: 'stops' }, STOPS.map(([a, b]) => h('li', {}, h('strong', {}, a), h('span', {}, b))))),
-      h('section', { class: 'honest' }, h('h2', {}, 'What puzzles can do, and what they cannot'),
-        h('p', {}, 'Practice makes you better at what you practise. One kind, speed training with refreshers, was followed by fewer cases of dementia over twenty years. But no puzzle does as much as moving, sleeping, hearing well and seeing people. So every set ends with one thing to do away from the screen.'),
+      h('section', { class: 'outside', id: 'outside' }, h('h2', {}, 'The bigger part happens off this screen'),
+        h('p', {}, 'Puzzles mostly make you better at puzzles. If you have only ten minutes today and have not moved yet, go for a walk and leave the set for later. It will still be here.'),
+        h('ul', {}, OUTSIDE.map(([a, b]) => h('li', {}, h('strong', {}, a), h('span', {}, b)))),
         h('a', { class: 'more', href: '#/evidence' }, 'Read the evidence')),
+      h('section', {}, h('h2', {}, 'What is in the ten minutes'), h('ol', { class: 'stops' }, STOPS.map(([a, b]) => h('li', {}, h('strong', {}, a), h('span', {}, b))))),
       h('section', { class: 'honest' }, h('h2', {}, 'Let your calendar nag you'),
         h('p', {}, 'There is no app and no login, so the site cannot call you back. Your calendar can.'),
         h('a', { class: 'more', href: '#/remind' }, 'Set a daily reminder'))),
